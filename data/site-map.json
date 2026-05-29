@@ -1,0 +1,86 @@
+{
+  "project": "Future Coders Lab",
+  "project_fa": "آزمایشگاه کدنویس‌های آینده",
+  "author": "دکتر مجتبی جهانیان",
+  "base_url": "https://mojtaba-jahanian.github.io/future-coders-lab/",
+  "books": [
+    {
+      "id": "book00",
+      "title": "جلد صفر: سفر هیجان‌انگیز من به دنیای کدنویسی و هوش مصنوعی",
+      "exercises": [
+        {
+          "code": "FC-B00-P08",
+          "title": "چرا پایتون؟",
+          "label": "صفحه ۸",
+          "type": "page",
+          "url": "books/book00/pages/p08-why-python.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/pages/p08-why-python.html"
+        },
+        {
+          "code": "FC-B00-L01",
+          "title": "سلام دنیا",
+          "label": "درس ۱",
+          "type": "lesson",
+          "url": "books/book00/lessons/l01-hello-world.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/lessons/l01-hello-world.html"
+        },
+        {
+          "code": "FC-B00-L02",
+          "title": "اسم من",
+          "label": "درس ۲",
+          "type": "lesson",
+          "url": "books/book00/lessons/l02-name-card.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/lessons/l02-name-card.html"
+        },
+        {
+          "code": "FC-B00-L03",
+          "title": "گفت‌وگو با باتو",
+          "label": "درس ۳",
+          "type": "lesson",
+          "url": "books/book00/lessons/l03-bato-chat.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/lessons/l03-bato-chat.html"
+        },
+        {
+          "code": "FC-B00-L04",
+          "title": "عددهای جادویی",
+          "label": "درس ۴",
+          "type": "lesson",
+          "url": "books/book00/lessons/l04-magic-numbers.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/lessons/l04-magic-numbers.html"
+        },
+        {
+          "code": "FC-B00-L05",
+          "title": "تصمیم‌گیر کوچک",
+          "label": "درس ۵",
+          "type": "lesson",
+          "url": "books/book00/lessons/l05-decision-maker.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/lessons/l05-decision-maker.html"
+        },
+        {
+          "code": "FC-B00-L06",
+          "title": "تکرار شادی",
+          "label": "درس ۶",
+          "type": "lesson",
+          "url": "books/book00/lessons/l06-happy-loop.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/lessons/l06-happy-loop.html"
+        },
+        {
+          "code": "FC-B00-L07",
+          "title": "نقاشی با کد",
+          "label": "درس ۷",
+          "type": "lesson",
+          "url": "books/book00/lessons/l07-code-drawing.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/lessons/l07-code-drawing.html"
+        },
+        {
+          "code": "FC-B00-PRJ",
+          "title": "پروژه پایانی: کارت معرفی هوشمند من",
+          "label": "پروژه پایانی",
+          "type": "project",
+          "url": "books/book00/projects/project-my-smart-card.html",
+          "full_url": "https://mojtaba-jahanian.github.io/future-coders-lab/books/book00/projects/project-my-smart-card.html"
+        }
+      ]
+    }
+  ]
+}
